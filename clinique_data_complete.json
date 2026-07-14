@@ -1,0 +1,88 @@
+{
+    "personnes": [
+        {
+            "type": "Medecin",
+            "nom": "Dr.becky kabembo",
+            "email": "b.kabembo@clinique.med",
+            "matricule": "MED-2026-med",
+            "specialite": "pediatrie"
+        },
+        {
+            "type": "Patient",
+            "nom": "pelagie",
+            "email": "pelagie@122",
+            "dossier_id": "PT003",
+            "prescriptions": []
+        },
+        {
+            "type": "Patient",
+            "nom": "pelagie",
+            "email": "pelagie@122",
+            "dossier_id": "PAT003",
+            "prescriptions": [
+                "paracetamol 500mg 1 comprimer toutes le 8 heures pendant 5 JOURS .repos et bonne hydratation ."
+            ]
+        },
+        {
+            "type": "Patient",
+            "nom": "DARYL",
+            "email": "DARYL@123",
+            "dossier_id": "PAT001",
+            "prescriptions": [
+                "consultation generale.vitaminec500mg:1comprime par jour pendant 10jours.repos de 48 H",
+                "consultation generale.vitaminec500mg:1comprime par jour pendant 10jours.repos de 48 H"
+            ]
+        },
+        {
+            "type": "Patient",
+            "nom": "DARYL",
+            "email": "DARYL@123",
+            "dossier_id": "PAT001",
+            "prescriptions": []
+        }
+    ],
+    "rdv": [
+        {
+            "patient_id": "PAT001",
+            "medecin_nom": "becky kabembo",
+            "date_heure": "12/07/2026 10:00"
+        },
+        {
+            "patient_id": "PAT003",
+            "medecin_nom": "becky kabembo",
+            "date_heure": "12/07/2026 10:00"
+        },
+        {
+            "patient_id": "PAT001",
+            "medecin_nom": "RUTH kasongo",
+            "date_heure": "13/07/2026 09:00"
+        },
+        {
+            "patient_id": "PAT001",
+            "medecin_nom": "RUTH kasongo",
+            "date_heure": "13/07/2026 09:00"
+        }
+    ],
+    "factures": [
+        {
+            "patient_id": "PAT003",
+            "montant": 25.0,
+            "statut": "Impayée"
+        },
+        {
+            "patient_id": "PAT001",
+            "montant": 100.0,
+            "statut": "Impayée"
+        },
+        {
+            "patient_id": "PAT001",
+            "montant": 100.0,
+            "statut": "Impayée"
+        },
+        {
+            "patient_id": "PAT001",
+            "montant": 100.0,
+            "statut": "Impayée"
+        }
+    ]
+}

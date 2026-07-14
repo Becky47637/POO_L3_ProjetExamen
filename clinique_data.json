@@ -1,0 +1,15 @@
+[
+    {
+        "type": "Medecin",
+        "nom": "Dr.becky kabembo",
+        "email": "b.kabembo@unh.medec",
+        "matricule": "MED2026001",
+        "specialite": "cardiologie"
+    },
+    {
+        "type": "Patient",
+        "nom": "kabembo kapana rebecca ",
+        "email": "rebeccakabembo817@gmail.com",
+        "dossier_id": "PAT001"
+    }
+]
